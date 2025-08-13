@@ -1,0 +1,23 @@
+name: news_app
+description: A Flutter news application
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  cached_network_image: ^3.3.0
+  intl: ^0.18.1
+  webview_flutter: ^4.4.2
+  flutter_html: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
